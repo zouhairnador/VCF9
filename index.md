@@ -19,6 +19,20 @@ vCenter, tests and routing path. 23 December 2026.
 
 </details>
 
+## Introduction
+
+I started learning VCF 9 after Broadcom's changes between VCF 5 and VCF 9. As an NSX architect, I quickly recognised the concepts I already knew. Many of them are familiar NSX components, renamed or presented in a different way.
+
+What really changes is where we work. Most of the tasks we used to do in the NSX UI can now be done from vCenter, in the vSphere Client, or from VCF Automation, which I will cover in another post.
+
+A good example is the Transit Gateway: a logical router that lives inside NSX, but that we create from the vCenter UI.
+
+There are several ways to deploy it, and the right one depends on what you need. In this post, I present three scenarios, each with its own use case:
+
+1. **Centralized:** the traffic leaves through NSX Edge nodes and a Tier-0 gateway.
+2. **Distributed:** each ESXi host sends the traffic directly to a VLAN, with no NSX Edge.
+3. **Distributed with a VNA:** the VMs stay on a private subnet, and a Virtual Network Appliance does the NAT, still with no NSX Edge.
+
 ## The lab
 
 The tests run in a **Holodeck** lab: a complete VCF 9.1.1 platform in
