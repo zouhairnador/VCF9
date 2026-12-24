@@ -21,7 +21,7 @@ vCenter, tests and routing path. 23 December 2026.
 
 ## Introduction
 
-I started learning VCF 9 after Broadcom's changes between VCF 5 and VCF 9. As an NSX architect, I quickly recognised the concepts I already knew. Many of them are familiar NSX components, renamed or presented in a different way.
+I started learning VCF 9 after Broadcom's changes between VCF 5 and VCF 9. As an Vmware/NSX architect, I quickly recognised the concepts I already knew. Many of them are familiar NSX components, renamed or presented in a different way.
 
 What really changes is where we work. Most of the tasks we used to do in the NSX UI can now be done from vCenter, in the vSphere Client, or from VCF Automation, which I will cover in another post.
 
